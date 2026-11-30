@@ -1,0 +1,835 @@
+{
+  "schema_version": 1,
+  "id": "pricewatch.bulgaria",
+  "version": "1.0.0",
+  "name": "Bulgaria",
+  "description": "Bulgarian retailers, secondhand marketplaces, store promotions and property listings. The property map and region filters are specific to Bulgaria. Some stores need optional browser tooling or an account; all stores start switched off.",
+  "license": "MIT",
+  "sources": [
+    {
+      "id": "alo",
+      "name": "ALO.bg",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "real_estate",
+      "listing_kind": null,
+      "base_url": "https://www.alo.bg",
+      "allowed_hosts": [
+        "www.alo.bg"
+      ],
+      "schedule_minutes": 240,
+      "rate_limit_rps": 0.15,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "alo"
+      }
+    },
+    {
+      "id": "ardes",
+      "name": "Ardes.bg",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "retailer",
+      "listing_kind": null,
+      "base_url": "https://ardes.bg",
+      "allowed_hosts": [
+        "ardes.bg"
+      ],
+      "schedule_minutes": 180,
+      "rate_limit_rps": 0.2,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "ardes"
+      }
+    },
+    {
+      "id": "bazar",
+      "name": "Bazar.bg",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "marketplace",
+      "listing_kind": null,
+      "base_url": "https://bazar.bg",
+      "allowed_hosts": [
+        "bazar.bg"
+      ],
+      "schedule_minutes": 60,
+      "rate_limit_rps": 0.2,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "bazar"
+      }
+    },
+    {
+      "id": "bcpea",
+      "name": "ЧСИ търгове",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "real_estate",
+      "listing_kind": null,
+      "base_url": "https://sales.bcpea.org",
+      "allowed_hosts": [
+        "sales.bcpea.org"
+      ],
+      "schedule_minutes": 360,
+      "rate_limit_rps": 0.2,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "bcpea"
+      }
+    },
+    {
+      "id": "emag",
+      "name": "eMAG Bulgaria",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "retailer",
+      "listing_kind": null,
+      "base_url": "https://www.emag.bg",
+      "allowed_hosts": [
+        "www.emag.bg"
+      ],
+      "schedule_minutes": 180,
+      "rate_limit_rps": 0.2,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "emag"
+      }
+    },
+    {
+      "id": "facebook_marketplace",
+      "name": "Facebook Marketplace",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "marketplace",
+      "listing_kind": null,
+      "base_url": "https://www.facebook.com/marketplace",
+      "allowed_hosts": [
+        "www.facebook.com"
+      ],
+      "schedule_minutes": 180,
+      "rate_limit_rps": 0.1,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "facebook_marketplace"
+      }
+    },
+    {
+      "id": "facebook_real_estate",
+      "name": "Facebook Marketplace Property",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "real_estate",
+      "listing_kind": null,
+      "base_url": "https://www.facebook.com/marketplace",
+      "allowed_hosts": [
+        "www.facebook.com"
+      ],
+      "schedule_minutes": 180,
+      "rate_limit_rps": 0.1,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "facebook_real_estate"
+      }
+    },
+    {
+      "id": "homes",
+      "name": "Homes.bg",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "real_estate",
+      "listing_kind": null,
+      "base_url": "https://www.homes.bg",
+      "allowed_hosts": [
+        "www.homes.bg"
+      ],
+      "schedule_minutes": 180,
+      "rate_limit_rps": 0.2,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "homes"
+      }
+    },
+    {
+      "id": "imot",
+      "name": "Imot.bg",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "real_estate",
+      "listing_kind": null,
+      "base_url": "https://www.imot.bg",
+      "allowed_hosts": [
+        "www.imot.bg"
+      ],
+      "schedule_minutes": 180,
+      "rate_limit_rps": 0.2,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "imot"
+      }
+    },
+    {
+      "id": "imotinet",
+      "name": "Imoti.net",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "real_estate",
+      "listing_kind": null,
+      "base_url": "https://www.imoti.net",
+      "allowed_hosts": [
+        "www.imoti.net"
+      ],
+      "schedule_minutes": 240,
+      "rate_limit_rps": 0.2,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "imotinet"
+      }
+    },
+    {
+      "id": "jarcomputers",
+      "name": "JAR Computers",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "retailer",
+      "listing_kind": null,
+      "base_url": "https://www.jarcomputers.com",
+      "allowed_hosts": [
+        "www.jarcomputers.com"
+      ],
+      "schedule_minutes": 240,
+      "rate_limit_rps": 0.2,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "jarcomputers"
+      }
+    },
+    {
+      "id": "olx",
+      "name": "OLX.bg",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "marketplace",
+      "listing_kind": null,
+      "base_url": "https://www.olx.bg",
+      "allowed_hosts": [
+        "www.olx.bg"
+      ],
+      "schedule_minutes": 60,
+      "rate_limit_rps": 0.2,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "olx"
+      }
+    },
+    {
+      "id": "ozone",
+      "name": "Ozone.bg",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "retailer",
+      "listing_kind": null,
+      "base_url": "https://www.ozone.bg",
+      "allowed_hosts": [
+        "www.ozone.bg"
+      ],
+      "schedule_minutes": 180,
+      "rate_limit_rps": 0.2,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "ozone"
+      }
+    },
+    {
+      "id": "pazaruvaj",
+      "name": "Pazaruvaj",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "aggregator",
+      "listing_kind": null,
+      "base_url": "https://www.pazaruvaj.com",
+      "allowed_hosts": [
+        "www.pazaruvaj.com"
+      ],
+      "schedule_minutes": 180,
+      "rate_limit_rps": 0.15,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "pazaruvaj"
+      }
+    },
+    {
+      "id": "plesio",
+      "name": "Plesio",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "retailer",
+      "listing_kind": null,
+      "base_url": "https://plesio.bg",
+      "allowed_hosts": [
+        "plesio.bg"
+      ],
+      "schedule_minutes": 240,
+      "rate_limit_rps": 0.2,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "plesio"
+      }
+    },
+    {
+      "id": "promo_bauhaus",
+      "name": "BAUHAUS offers",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "chain",
+      "listing_kind": null,
+      "base_url": "https://bauhaus.bg",
+      "allowed_hosts": [
+        "bauhaus.bg"
+      ],
+      "schedule_minutes": 360,
+      "rate_limit_rps": 0.4,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "promo_bauhaus"
+      }
+    },
+    {
+      "id": "promo_billa",
+      "name": "BILLA offers",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "chain",
+      "listing_kind": null,
+      "base_url": "https://www.billa.bg",
+      "allowed_hosts": [
+        "www.billa.bg"
+      ],
+      "schedule_minutes": 360,
+      "rate_limit_rps": 0.4,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "promo_billa"
+      }
+    },
+    {
+      "id": "promo_burlex",
+      "name": "Burlex promotions",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "chain",
+      "listing_kind": null,
+      "base_url": "https://burlex.bg",
+      "allowed_hosts": [
+        "burlex.bg"
+      ],
+      "schedule_minutes": 360,
+      "rate_limit_rps": 0.3,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "promo_burlex"
+      }
+    },
+    {
+      "id": "promo_cba",
+      "name": "CBA offers",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "chain",
+      "listing_kind": null,
+      "base_url": "https://cba.bg",
+      "allowed_hosts": [
+        "cba.bg"
+      ],
+      "schedule_minutes": 360,
+      "rate_limit_rps": 0.3,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "promo_cba"
+      }
+    },
+    {
+      "id": "promo_fantastico",
+      "name": "Fantastico offers",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "chain",
+      "listing_kind": null,
+      "base_url": "https://www.fantastico.bg",
+      "allowed_hosts": [
+        "www.fantastico.bg"
+      ],
+      "schedule_minutes": 360,
+      "rate_limit_rps": 0.3,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "promo_fantastico"
+      }
+    },
+    {
+      "id": "promo_homemax",
+      "name": "HomeMax offers",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "chain",
+      "listing_kind": null,
+      "base_url": "https://www.home-max.bg",
+      "allowed_hosts": [
+        "www.home-max.bg"
+      ],
+      "schedule_minutes": 360,
+      "rate_limit_rps": 0.4,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "promo_homemax"
+      }
+    },
+    {
+      "id": "promo_ikea",
+      "name": "IKEA offers",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "chain",
+      "listing_kind": null,
+      "base_url": "https://www.ikea.bg",
+      "allowed_hosts": [
+        "www.ikea.bg"
+      ],
+      "schedule_minutes": 360,
+      "rate_limit_rps": 0.4,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "promo_ikea"
+      }
+    },
+    {
+      "id": "promo_jysk",
+      "name": "JYSK offers",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "chain",
+      "listing_kind": null,
+      "base_url": "https://jysk.bg",
+      "allowed_hosts": [
+        "jysk.bg"
+      ],
+      "schedule_minutes": 360,
+      "rate_limit_rps": 0.5,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "promo_jysk"
+      }
+    },
+    {
+      "id": "promo_kaufland",
+      "name": "Kaufland offers",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "chain",
+      "listing_kind": null,
+      "base_url": "https://www.kaufland.bg",
+      "allowed_hosts": [
+        "www.kaufland.bg"
+      ],
+      "schedule_minutes": 360,
+      "rate_limit_rps": 0.3,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "promo_kaufland"
+      }
+    },
+    {
+      "id": "promo_kimbino",
+      "name": "Kimbino brochures",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "chain",
+      "listing_kind": null,
+      "base_url": "https://www.kimbino.bg",
+      "allowed_hosts": [
+        "www.kimbino.bg"
+      ],
+      "schedule_minutes": 720,
+      "rate_limit_rps": 0.4,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "promo_kimbino"
+      }
+    },
+    {
+      "id": "promo_lidl",
+      "name": "Lidl offers",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "chain",
+      "listing_kind": null,
+      "base_url": "https://www.lidl.bg",
+      "allowed_hosts": [
+        "www.lidl.bg"
+      ],
+      "schedule_minutes": 360,
+      "rate_limit_rps": 0.4,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "promo_lidl"
+      }
+    },
+    {
+      "id": "promo_metro",
+      "name": "METRO offers",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "chain",
+      "listing_kind": null,
+      "base_url": "https://www.metro.bg",
+      "allowed_hosts": [
+        "www.metro.bg"
+      ],
+      "schedule_minutes": 360,
+      "rate_limit_rps": 0.5,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "promo_metro"
+      }
+    },
+    {
+      "id": "promo_mrbricolage",
+      "name": "Mr. Bricolage offers",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "chain",
+      "listing_kind": null,
+      "base_url": "https://mr-bricolage.bg",
+      "allowed_hosts": [
+        "mr-bricolage.bg"
+      ],
+      "schedule_minutes": 360,
+      "rate_limit_rps": 0.4,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "promo_mrbricolage"
+      }
+    },
+    {
+      "id": "promo_mymarket",
+      "name": "My Market promotions",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "chain",
+      "listing_kind": null,
+      "base_url": "https://www.my-market.bg",
+      "allowed_hosts": [
+        "www.my-market.bg"
+      ],
+      "schedule_minutes": 360,
+      "rate_limit_rps": 0.3,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "promo_mymarket"
+      }
+    },
+    {
+      "id": "promo_praktiker",
+      "name": "Praktiker offers",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "chain",
+      "listing_kind": null,
+      "base_url": "https://praktiker.bg",
+      "allowed_hosts": [
+        "praktiker.bg"
+      ],
+      "schedule_minutes": 360,
+      "rate_limit_rps": 0.3,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "promo_praktiker"
+      }
+    },
+    {
+      "id": "promo_tmarket",
+      "name": "T MARKET offers",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "chain",
+      "listing_kind": null,
+      "base_url": "https://tmarket.bg",
+      "allowed_hosts": [
+        "tmarket.bg"
+      ],
+      "schedule_minutes": 360,
+      "rate_limit_rps": 0.3,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "promo_tmarket"
+      }
+    },
+    {
+      "id": "technomarket",
+      "name": "Technomarket",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "retailer",
+      "listing_kind": null,
+      "base_url": "https://www.technomarket.bg",
+      "allowed_hosts": [
+        "www.technomarket.bg"
+      ],
+      "schedule_minutes": 180,
+      "rate_limit_rps": 0.2,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "technomarket"
+      }
+    },
+    {
+      "id": "technopolis",
+      "name": "Technopolis",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "retailer",
+      "listing_kind": null,
+      "base_url": "https://www.technopolis.bg",
+      "allowed_hosts": [
+        "www.technopolis.bg"
+      ],
+      "schedule_minutes": 180,
+      "rate_limit_rps": 0.2,
+      "decimal_separator": ".",
+      "unavailable": [
+        "out of stock",
+        "unavailable"
+      ],
+      "adapter": {
+        "type": "builtin",
+        "name": "technopolis"
+      }
+    }
+  ]
+}
