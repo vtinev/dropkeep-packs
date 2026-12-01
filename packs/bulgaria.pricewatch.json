@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "pricewatch.bulgaria",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Bulgaria",
   "description": "Bulgarian retailers, secondhand marketplaces, store promotions and property listings. The property map and region filters are specific to Bulgaria. Some stores need optional browser tooling or an account; all stores start switched off.",
   "license": "MIT",
@@ -354,6 +354,72 @@
       "adapter": {
         "type": "builtin",
         "name": "pazaruvaj"
+      }
+    },
+    {
+      "id": "pcflip",
+      "name": "PCFlip",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "marketplace",
+      "listing_kind": null,
+      "base_url": "https://pcflip.bg",
+      "allowed_hosts": [
+        "pcflip.bg",
+        "www.pcflip.bg"
+      ],
+      "schedule_minutes": 180,
+      "rate_limit_rps": 0.2,
+      "decimal_separator": ",",
+      "unavailable": [
+        "изчерпан",
+        "няма в наличност",
+        "out of stock"
+      ],
+      "adapter": {
+        "type": "html",
+        "search": {
+          "url": "https://pcflip.bg/page/{page}/?s={query}&post_type=product",
+          "max_pages": 3,
+          "page_start": 1
+        },
+        "item": "section.product",
+        "fields": {
+          "title": {
+            "selector": "h3.product-name a"
+          },
+          "url": {
+            "selector": "h3.product-name a",
+            "attr": "href"
+          },
+          "price": {
+            "selector": ".price ins .woocommerce-Price-amount:not(.amount-bgn) || .price > .woocommerce-Price-amount:not(.amount-bgn)"
+          },
+          "image": {
+            "selector": ".thumbnail-wrapper img",
+            "attr": "data-src||src"
+          },
+          "availability": {
+            "selector": ".out-of-stock || .stock || .loop-add-to-cart"
+          }
+        },
+        "detail": {
+          "title": {
+            "selector": "h1.product_title || h1.entry-title || h1"
+          },
+          "price": {
+            "selector": ".summary .price ins .woocommerce-Price-amount:not(.amount-bgn) || .summary .price > .woocommerce-Price-amount:not(.amount-bgn)"
+          },
+          "image": {
+            "selector": ".woocommerce-product-gallery__image img",
+            "attr": "data-src||src"
+          },
+          "availability": {
+            "selector": ".summary .stock"
+          }
+        }
       }
     },
     {
