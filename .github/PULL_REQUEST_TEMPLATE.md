@@ -6,8 +6,8 @@
 
 ## Checklist
 
-- [ ] File is placed under `packs/<name>.pricewatch.json`
-- [ ] Tested with **Preview products** in PriceWatch on: _(YYYY-MM-DD)_
+- [ ] File is placed under `packs/<name>.dropkeep.json`
+- [ ] Tested with **Preview products** in Dropkeep on: _(YYYY-MM-DD)_
 - [ ] Pack and store IDs are stable (existing stores will update rather than duplicate)
 - [ ] No personal data, cookies, or credentials included
 - [ ] `README.md` table updated
