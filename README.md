@@ -10,10 +10,19 @@ Community-maintained source packs for [Dropkeep](https://github.com/vtinev/dropk
 
 ## How to install a pack
 
-1. Open the pack file you want from the table above and click **Download raw file**.
-2. In Dropkeep, open **Sources**.
-3. Click **Import pack** (or drag and drop the `.dropkeep.json` file onto the page).
-4. Review the stores and confirm. All stores start switched off by default so you can enable only the ones you want.
+**From a link (recommended).** In Dropkeep, open **Sources**, click **Add from link** and paste this repository's address:
+
+```
+https://github.com/vtinev/dropkeep-packs
+```
+
+Pick the pack, review the stores and confirm. Packs added this way show where they came from and get a **Refresh** button: Dropkeep checks the link once a day and shows **Update available** when the pack changes. Refreshing updates the stores you installed, adds stores that are new to the pack switched off, and keeps any store the pack drops. **Restore previous rules** undoes a refresh. You can also paste a link straight to one pack file.
+
+**From a file.** Open the pack file from the table above, click **Download raw file**, then in **Sources** click **Import file** (or drop the `.dropkeep.json` file onto the page). Packs imported from a file do not refresh.
+
+All stores start switched off, so you can enable only the ones you want.
+
+Adding from a link needs a Dropkeep release newer than 0.2.0.
 
 ## Contributing a pack
 
