@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "id": "pricewatch.bulgaria",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "name": "Bulgaria",
-  "description": "Bulgarian retailers, secondhand marketplaces, store promotions and property listings. The property map and region filters are specific to Bulgaria. Some stores need optional browser tooling or an account; all stores start switched off.",
+  "description": "Bulgarian retailers, secondhand marketplaces, store promotions and property listings. The property map and region filters are specific to Bulgaria. Every store works over plain HTTP with no extra browser tooling; Ozone and Pazaruvaj need a Dropkeep release newer than 0.2.0. The two Facebook sources need your own Facebook session cookie (PW_FACEBOOK_COOKIE). All stores start switched off.",
   "license": "MIT",
   "sources": [
     {

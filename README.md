@@ -6,7 +6,7 @@ Community-maintained source packs for [Dropkeep](https://github.com/vtinev/dropk
 
 | Pack | Country | File | Description |
 | --- | --- | --- | --- |
-| **Bulgaria** | BG | [`packs/bulgaria.dropkeep.json`](packs/bulgaria.dropkeep.json) | Bulgarian retailers, secondhand marketplaces, store promotions, and property listings. |
+| **Bulgaria** | BG | [`packs/bulgaria.dropkeep.json`](packs/bulgaria.dropkeep.json) | Bulgarian retailers, secondhand marketplaces, store promotions, and property listings. Works over plain HTTP; the Facebook sources need your own session cookie. Tested 2026-12-08. |
 
 ## How to install a pack
 
