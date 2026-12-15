@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "pricewatch.bulgaria",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "name": "Bulgaria",
   "description": "Bulgarian retailers, secondhand marketplaces, store promotions and property listings. The property map and region filters are specific to Bulgaria. Every store works over plain HTTP with no extra browser tooling; Ozone and Pazaruvaj need a Dropkeep release newer than 0.2.0. The two Facebook sources need your own Facebook session cookie (PW_FACEBOOK_COOKIE). All stores start switched off.",
   "license": "MIT",
@@ -11,6 +11,66 @@
     "BG"
   ],
   "sources": [
+    {
+      "id": "aliexpress",
+      "name": "AliExpress",
+      "country": "CN",
+      "language": "en",
+      "currency": "EUR",
+      "timezone": "UTC",
+      "kind": "marketplace",
+      "listing_kind": null,
+      "base_url": "https://www.aliexpress.com",
+      "allowed_hosts": [
+        "www.aliexpress.com",
+        "aliexpress.com",
+        "bg.aliexpress.com"
+      ],
+      "schedule_minutes": 180,
+      "rate_limit_rps": 0.2,
+      "decimal_separator": ".",
+      "unavailable": [
+        "Sorry, this item is no longer available",
+        "Out of stock"
+      ],
+      "adapter": {
+        "type": "html",
+        "search": {
+          "url": "https://www.aliexpress.com/wholesale?SearchText={query}&page={page}",
+          "max_pages": 2,
+          "page_start": 1
+        },
+        "item": ".search-item-card-wrapper-gallery",
+        "fields": {
+          "title": {
+            "selector": "h3 || h1 || [class*='title']"
+          },
+          "url": {
+            "selector": "a[href*='/item/'] || a[href]",
+            "attr": "href"
+          },
+          "price": {
+            "selector": "[class*='price-sale'] || [class*='price-current'] || [class*='price--']"
+          },
+          "image": {
+            "selector": "img",
+            "attr": "src||data-src"
+          }
+        },
+        "detail": {
+          "title": {
+            "selector": "h1[data-pl='product-title'] || h1 || title"
+          },
+          "price": {
+            "selector": "[class*='price--currentPriceText'] || [class*='price-sale'] || [class*='price-current']"
+          },
+          "image": {
+            "selector": "meta[property='og:image'] || img[class*='magnifier'] || img",
+            "attr": "src||data-src"
+          }
+        }
+      }
+    },
     {
       "id": "alo",
       "name": "ALO.bg",
@@ -900,6 +960,69 @@
       "adapter": {
         "type": "builtin",
         "name": "technopolis"
+      }
+    },
+    {
+      "id": "trendyol",
+      "name": "Trendyol",
+      "country": "BG",
+      "language": "bg",
+      "currency": "EUR",
+      "timezone": "Europe/Sofia",
+      "kind": "marketplace",
+      "listing_kind": null,
+      "base_url": "https://www.trendyol.com",
+      "allowed_hosts": [
+        "www.trendyol.com",
+        "trendyol.com"
+      ],
+      "schedule_minutes": 180,
+      "rate_limit_rps": 0.2,
+      "decimal_separator": ",",
+      "unavailable": [
+        "Изчерпан",
+        "Out of stock",
+        "Tükendi"
+      ],
+      "adapter": {
+        "type": "html",
+        "search": {
+          "url": "https://www.trendyol.com/bg/sr?q={query}&pi={page}",
+          "max_pages": 2,
+          "page_start": 1
+        },
+        "item": ".product-card, .p-card-wrppr, [data-testid='product-card']",
+        "fields": {
+          "title": {
+            "selector": ".product-name || .prdct-desc-cntnr-name || h3"
+          },
+          "url": {
+            "selector": "a[href*='-p-']",
+            "attr": "href"
+          },
+          "price": {
+            "selector": "[data-testid='price-current-price'] || .price-value || .prc-box-dscntd || .single-price || .discounted-price || .price-section"
+          },
+          "image": {
+            "selector": "img",
+            "attr": "src||data-src"
+          }
+        },
+        "detail": {
+          "title": {
+            "selector": "h1.pr-new-br || h1.product-title || h1"
+          },
+          "price": {
+            "selector": "[data-testid='price-current-price'] || .prc-dsc || .price-value || .discounted-price"
+          },
+          "image": {
+            "selector": ".base-product-image img || .product-slide img || img[src*='dsmcdn']",
+            "attr": "src||data-src"
+          },
+          "availability": {
+            "selector": ".add-to-basket-button || [data-testid='add-to-basket']"
+          }
+        }
       }
     }
   ]
