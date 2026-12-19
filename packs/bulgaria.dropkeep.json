@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "pricewatch.bulgaria",
-  "version": "1.4.0",
+  "version": "1.3.0",
   "name": "Bulgaria",
   "description": "Bulgarian retailers, secondhand marketplaces, store promotions and property listings. The property map and region filters are specific to Bulgaria. Every store works over plain HTTP with no extra browser tooling; Ozone and Pazaruvaj need a Dropkeep release newer than 0.2.0. The two Facebook sources need your own Facebook session cookie (PW_FACEBOOK_COOKIE). All stores start switched off.",
   "license": "MIT",
@@ -272,32 +272,6 @@
       }
     },
     {
-      "id": "ikea",
-      "name": "IKEA Bulgaria",
-      "country": "BG",
-      "language": "bg",
-      "currency": "EUR",
-      "timezone": "Europe/Sofia",
-      "kind": "retailer",
-      "listing_kind": null,
-      "base_url": "https://www.ikea.bg",
-      "allowed_hosts": [
-        "www.ikea.bg",
-        "ikea.bg"
-      ],
-      "schedule_minutes": 180,
-      "rate_limit_rps": 0.2,
-      "decimal_separator": ".",
-      "unavailable": [
-        "out of stock",
-        "unavailable"
-      ],
-      "adapter": {
-        "type": "builtin",
-        "name": "ikea"
-      }
-    },
-    {
       "id": "imot",
       "name": "Imot.bg",
       "country": "BG",
@@ -536,32 +510,6 @@
       "adapter": {
         "type": "builtin",
         "name": "plesio"
-      }
-    },
-    {
-      "id": "praktiker",
-      "name": "Praktiker",
-      "country": "BG",
-      "language": "bg",
-      "currency": "EUR",
-      "timezone": "Europe/Sofia",
-      "kind": "retailer",
-      "listing_kind": null,
-      "base_url": "https://praktiker.bg",
-      "allowed_hosts": [
-        "praktiker.bg",
-        "www.praktiker.bg"
-      ],
-      "schedule_minutes": 180,
-      "rate_limit_rps": 0.2,
-      "decimal_separator": ".",
-      "unavailable": [
-        "out of stock",
-        "unavailable"
-      ],
-      "adapter": {
-        "type": "builtin",
-        "name": "praktiker"
       }
     },
     {
